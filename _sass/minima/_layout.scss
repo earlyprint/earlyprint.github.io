@@ -5,7 +5,7 @@
   // border-top: 5px solid $brand-color;
   border-bottom: 1px solid $grey-color-light;
   min-height: $spacing-unit * 1.865;
-  background-color: darken($grey-color, 20%);
+  background-color: #4f4f4f; // was darken($grey-color, 20%)
 
 
   // Positioning context for the mobile navigation icon
@@ -143,8 +143,8 @@
   @include media-query($on-palm) {
     position: absolute;
     top: 9px;
-    right: $spacing-unit / 2;
-    background-color: darken($grey-color, 20%);
+    right: $spacing-unit * 0.5;
+    background-color: #4f4f4f; // was darken($grey-color, 20%)
     border: 1px solid $grey-color-light;
     border-radius: 5px;
     text-align: right;
@@ -215,7 +215,7 @@
 
 .footer-heading {
   @include relative-font-size(1.125);
-  margin-bottom: $spacing-unit / 2;
+  margin-bottom: $spacing-unit * 0.5;
 }
 
 .contact-list,
@@ -227,14 +227,14 @@
 .footer-col-wrapper {
   @include relative-font-size(0.9375);
   color: $grey-color;
-  margin-left: -$spacing-unit / 2;
+  margin-left: -$spacing-unit * 0.5;
   @extend %clearfix;
 }
 
 .footer-col {
   float: left;
-  margin-bottom: $spacing-unit / 2;
-  padding-left: $spacing-unit / 2;
+  margin-bottom: $spacing-unit * 0.5;
+  padding-left: $spacing-unit * 0.5;
 }
 
 .footer-col-1 {

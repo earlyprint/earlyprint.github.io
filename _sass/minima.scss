@@ -16,8 +16,8 @@ $background-color: #ffffff !default;
 $brand-color:      #2a7ae2 !default;
 
 $grey-color:       #828282 !default;
-$grey-color-light: lighten($grey-color, 40%) !default;
-$grey-color-dark:  darken($grey-color, 25%) !default;
+$grey-color-light: #e8e8e8 !default; // was lighten($grey-color, 40%)
+$grey-color-dark:  #424242 !default; // was darken($grey-color, 25%)
 
 $table-text-align: left !default;
 
