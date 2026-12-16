@@ -1,0 +1,13 @@
+<div id="outage-banner" role="status"
+     style="background:#fff4d6; border-bottom:2px solid #e0a800; color:#4a3b00; font-family:sans-serif; font-size:0.95rem; line-height:1.4; padding:0.6rem 2.5rem 0.6rem 1rem; position:relative; text-align:center;">
+  <strong>Service notice:</strong>
+  A key EarlyPrint server is temporarily offline. The <strong>Library</strong>,
+  <strong>Corpus Search</strong>, <strong>N-gram Browser</strong>, and <strong>Phrase Search</strong>
+  are currently unavailable. We are working to restore them and apologize for the inconvenience.
+  <button type="button" aria-label="Dismiss notice"
+          onclick="document.getElementById('outage-banner').style.display='none'; try { sessionStorage.setItem('epOutageDismissed','1'); } catch(e) {}"
+          style="position:absolute; right:0.6rem; top:50%; transform:translateY(-50%); background:none; border:none; font-size:1.3rem; line-height:1; color:#4a3b00; cursor:pointer;">&times;</button>
+</div>
+<script>
+  try { if (sessionStorage.getItem('epOutageDismissed')) document.getElementById('outage-banner').style.display = 'none'; } catch (e) {}
+</script>

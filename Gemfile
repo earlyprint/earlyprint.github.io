@@ -30,3 +30,7 @@ gem "tzinfo-data", platforms: [:mingw, :mswin, :x64_mingw, :jruby]
 gem "wdm", "~> 0.1.0" if Gem.win_platform?
 
 gem "kramdown-parser-gfm"
+
+# Ruby 4.0 no longer ships these as default gems; Jekyll 4.4 still requires them.
+gem "logger"
+gem "bigdecimal"
